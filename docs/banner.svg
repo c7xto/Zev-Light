@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 300" width="880" height="300" role="img" aria-label="Zev Light: a voice switch for your phone's torch that ignores 'offer'">
+<style>
+ text{font-family:-apple-system,Segoe UI,Roboto,"Noto Sans Malayalam","Nirmala UI",Helvetica,Arial,sans-serif}
+ .lit{animation:lit 9s infinite}
+ .p1{animation:p1 9s infinite} .p2{opacity:0;animation:p2 9s infinite} .p3{opacity:0;animation:p3 9s infinite}
+ .t1{opacity:0;animation:t1 9s infinite} .t2{opacity:0;animation:t2 9s infinite} .t3{opacity:0;animation:t3 9s infinite}
+ @keyframes lit{0%,36%{opacity:1}39%,68%{opacity:0}71%,100%{opacity:1}}
+ @keyframes p1{0%,31%{opacity:1}33%,100%{opacity:0}}
+ @keyframes p2{0%,33%{opacity:0}35%,64%{opacity:1}66%,100%{opacity:0}}
+ @keyframes p3{0%,66%{opacity:0}68%,97%{opacity:1}100%{opacity:0}}
+ @keyframes t1{0%,8%{opacity:0}11%,31%{opacity:1}33%,100%{opacity:0}}
+ @keyframes t2{0%,37%{opacity:0}39%,64%{opacity:1}66%,100%{opacity:0}}
+ @keyframes t3{0%,69%{opacity:0}71%,97%{opacity:1}100%{opacity:0}}
+ @media (prefers-reduced-motion:reduce){*{animation:none!important} .p1,.t1{opacity:0} .p3,.t3,.lit{opacity:1}}
+</style>
+<defs>
+ <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#24242C"/><stop offset="1" stop-color="#08080A"/></linearGradient>
+ <linearGradient id="b" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFE680"/><stop offset="1" stop-color="#FFB000"/></linearGradient>
+ <radialGradient id="g"><stop offset="0" stop-color="#FFB800" stop-opacity=".55"/><stop offset="1" stop-color="#FFB800" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="880" height="300" rx="28" fill="#000"/>
+<svg x="48" y="60" width="180" height="180" viewBox="18 18 72 72">
+ <rect x="18" y="18" width="72" height="72" rx="17" fill="url(#n)"/>
+ <path fill="#2C2C2E" stroke="#636366" stroke-width="1" d="M46,61.1 A18,18 0 1 1 62,61.1 L61,65 H47 Z"/>
+ <g class="lit"><circle cx="54" cy="45" r="32" fill="url(#g)"/><path fill="url(#b)" d="M46,61.1 A18,18 0 1 1 62,61.1 L61,65 H47 Z"/></g>
+ <path fill="#fff" d="M45,68 H63 A3,3 0 0 1 63,74 H45 A3,3 0 0 1 45,68 Z M48,77.5 H60 A3,3 0 0 1 60,83.5 H48 A3,3 0 0 1 48,77.5 Z"/>
+ <path fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="3.5" stroke-linecap="round" d="M31.5,32 A26,26 0 0 0 31.5,58 M76.5,32 A26,26 0 0 1 76.5,58"/>
+</svg>
+<text x="270" y="108" fill="#fff" font-size="54" font-weight="700">Zev Light</text>
+<text x="272" y="146" fill="#8e8e93" font-size="22">Say "light off". Not "offer".</text>
+<rect x="270" y="176" width="560" height="70" rx="35" fill="#1c1c1e"/>
+<text class="p1" x="306" y="222" fill="#fff" font-size="32" font-weight="600">“special offer”</text>
+<text class="p2" x="306" y="222" fill="#fff" font-size="32" font-weight="600">“light off”</text>
+<text class="p3" x="306" y="222" fill="#fff" font-size="32" font-weight="600">“ലൈറ്റ് ഓൺ”</text>
+<text class="t1" x="800" y="220" fill="#8e8e93" font-size="20" text-anchor="end">ignored</text>
+<text class="t2" x="800" y="220" fill="#ffd60a" font-size="20" font-weight="600" text-anchor="end">light off</text>
+<text class="t3" x="800" y="220" fill="#ffd60a" font-size="20" font-weight="600" text-anchor="end">light on</text>
+</svg>

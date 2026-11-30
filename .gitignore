@@ -1,0 +1,13 @@
+# build output (the APK is attached to GitHub Releases, not committed)
+build/
+
+# signing keys and their passwords: never commit
+*.keystore
+*.jks
+*.p12
+*.pass
+*.idsig
+keys/
+
+# local design previews
+build-mockups/

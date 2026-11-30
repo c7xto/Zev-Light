@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A glowing bulb with sound arcs (a voice switch). Inside the adaptive-icon safe zone (centre 66 of 108). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <path android:pathData="M54,45 m-30,0 a30,30 0 1 0 60,0 a30,30 0 1 0 -60,0">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="radial" android:centerX="54" android:centerY="45" android:gradientRadius="30"
+                android:startColor="#66FFC21A" android:endColor="#00FFC21A" />
+        </aapt:attr>
+    </path>
+    <path android:pathData="M46,61.1 A18,18 0 1 1 62,61.1 L61,65 H47 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="54" android:startY="27" android:endX="54" android:endY="65"
+                android:startColor="#FFE680" android:endColor="#FFB000" />
+        </aapt:attr>
+    </path>
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M45,68 H63 A3,3 0 0 1 63,74 H45 A3,3 0 0 1 45,68 Z M48,77.5 H60 A3,3 0 0 1 60,83.5 H48 A3,3 0 0 1 48,77.5 Z" />
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="3.5" android:strokeLineCap="round" android:strokeAlpha="0.85"
+        android:pathData="M31.5,32 A26,26 0 0 0 31.5,58 M76.5,32 A26,26 0 0 1 76.5,58" />
+</vector>
